@@ -70,4 +70,4 @@ Use o número no formato internacional, com código do país e DDD, sem espaços
 
 ## Licença
 
-Este repositório foi criado como projeto de aprendizado pessoal. Caso queira reutilizar ou adaptar o código, consulte o responsável pelo projeto.
+Este repositório foi criado como projeto de aprendizado pessoal.
